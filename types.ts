@@ -1,0 +1,7 @@
+export enum AppView {
+  HOME = 'HOME',
+  QR_GENERATOR = 'QR_GENERATOR',
+  RANDOM_PICKER = 'RANDOM_PICKER',
+  TIMER = 'TIMER',
+  DICE = 'DICE'
+}
